@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="w-full h-[50px] bg-black rounded bg-gradient-to-r from-gray-900 to-purple-700 pt-2 ">
+        <ul class="flex text-white gap-5 flex-row justify-center ">
+            <li><a class=" hover:bg-yellow-500 p-2 rounded-2xl text-lg    h-[40] w-[60px]">home</a></li>
+             <li><a class="hover:bg-yellow-500 p-2 rounded-xl text-lg     h-[40] w-[60px]">products</a></li>
+              <li> <a class=" hover:bg-yellow-500 p-2 rounded-xl text-lg  h-[40] w-[60px] ">contacts</a></li>
+               <li><a class=" hover:bg-yellow-500 p-2 rounded-xl text-lg  h-[40] w-[60px] ">login</a></li>
+               <li>
+                <form class="mt-1 flex">
+                   
+                        <input class="text-black border-1 border-black-500 text-center rounded-lg border-black-500 bg-white type="search" placeholder="search products">
+
+                    
+                  <button class="bg-black  text-white px-5 rounded-lg hover:bg-yellow-500 ml-2" type="submit">click</button>
+                </form>
+               </li>
+        </ul>
+    </div>
+    
+  <!-- herosection -->
+ <div
+  class="relative w-full h-screen bg-cover bg-center bg-no-repeat"
+  style="background-image: url('https://images.unsplash.com/photo-1587702068694-a909ef4aa346?w=1200&auto=format&fit=crop&q=80');"
+>
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 flex h-full flex-col justify-center items-center px-6 text-center">
+
+    <h1 class="text-white text-5xl md:text-7xl font-bold">
+      Transform Your Workspace
+    </h1>
+
+    <h1 class="text-yellow-400 text-5xl md:text-7xl font-bold mt-2">
+      with Premium Office Furniture
+    </h1>
+
+    <p class="text-gray-200 text-lg md:text-2xl max-w-3xl mt-6">
+      Discover ergonomic chairs, executive desks, workstations, and modern
+      office solutions designed for productivity and comfort.
+    </p>
+
+    <button
+      class="mt-8 px-8 py-3 rounded-lg text-white bg-gradient-to-r from-black to-blue-700 hover:from-blue-700 hover:to-yellow-500 transition-all duration-300">
+      Explore
+    </button>
+
+  </div>
+
+</div>
+ <!-- products -->
+  <div class="bg-black w-full h-[300px] mt-1 flex gap-2  justify-evenly items-center">
+
+   
+    
+     <div class="bg-black text-2xl text-white h-[200px] w-[300px] flex items-center justify-center  rounded-lg mt-4  shadow-lg hover:shadow-blue-500">✓ High Quality Materials</div>
+    <div class="bg-black text-2xl text-white h-[200px] w-[300px]  flex items-center justify-center rounded-lg mt-4 shadow-lg hover:shadow-blue-500">✓Fast Delivery</div>
+    <div class="bg-black text-2xl text-white h-[200px] w-[300px]  flex items-center justify-center rounded-lg mt-4 shadow-lg hover:shadow-blue-500">✓Affordable Prices</div>
+  </div>
+
+    <!-- <p>products</p> -->
+     <div class="w-full bg-black py-20">
+
+    <!-- Heading -->
+    <h1 class="text-5xl font-bold text-white text-center">
+        Why Choose Us
+    </h1>
+
+    <p class="text-gray-400 text-center mt-4 mb-12">
+        Premium office furniture built for comfort and productivity.
+    </p>
+
+    <!-- ONE Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-[90%] mx-auto">
+
+        <!-- Card 1 -->
+        <div class="bg-gray-900 rounded-2xl p-8 text-center border border-gray-800 hover:border-yellow-400 hover:-translate-y-2 hover:shadow-2xl hover:shadow-yellow-500/30 transition duration-300">
+            <img
+                src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500"
+                alt="Office Chair"
+                class="w-full h-56 object-cover rounded-xl mb-5">
+            <h2 class="text-white text-2xl font-bold">Premium Quality</h2>
+            <p class="text-gray-400 mt-4">
+                Built from durable materials for long-lasting use.
+            </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-gray-900 rounded-2xl p-8 text-center border border-gray-800 hover:border-blue-400 hover:-translate-y-2 hover:shadow-2xl hover:shadow-blue-500/30 transition duration-300">
+            <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=500"
+                alt="Office Desk"
+                class="w-full h-56 object-cover rounded-xl mb-5">
+            <h2 class="text-white text-2xl font-bold">Fast Delivery</h2>
+            <p class="text-gray-400 mt-4">
+                Safe and quick delivery across Pakistan.
+            </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-gray-900 rounded-2xl p-8 text-center border border-gray-800 hover:border-green-400 hover:-translate-y-2 hover:shadow-2xl hover:shadow-green-500/30 transition duration-300">
+            <img
+                src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?w=500"
+                alt="Office Table"
+                class="w-full h-56 object-cover rounded-xl mb-5">
+            <h2 class="text-white text-2xl font-bold">Affordable Prices</h2>
+            <p class="text-gray-400 mt-4">
+                High-quality furniture at competitive prices.
+            </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-gray-900 rounded-2xl p-8 text-center border border-gray-800 hover:border-purple-400 hover:-translate-y-2 hover:shadow-2xl hover:shadow-purple-500/30 transition duration-300">
+            <img
+                src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=500"
+                alt="Meeting Room Furniture"
+                class="w-full h-56 object-cover rounded-xl mb-5">
+            <h2 class="text-white text-2xl font-bold">Warranty</h2>
+            <p class="text-gray-400 mt-4">
+                Every product comes with a quality guarantee.
+            </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-gray-900 rounded-2xl p-8 text-center border border-gray-800 hover:border-red-400 hover:-translate-y-2 hover:shadow-2xl hover:shadow-red-500/30 transition duration-300">
+            <img
+                src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=500"
+                alt="Office Workspace"
+                class="w-full h-56 object-cover rounded-xl mb-5">
+            <h2 class="text-white text-2xl font-bold">Expert Team</h2>
+            <p class="text-gray-400 mt-4">
+                Professional advice for every office setup.
+            </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-gray-900 rounded-2xl p-8 text-center border border-gray-800 hover:border-cyan-400 hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/30 transition duration-300">
+            <img
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500"
+                alt="Modern Office Furniture"
+                class="w-full h-56 object-cover rounded-xl mb-5">
+            <h2 class="text-white text-2xl font-bold">Modern Designs</h2>
+            <p class="text-gray-400 mt-4">
+                Stylish furniture for productive workspaces.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+<!-- featured products -->
+<!-- Featured Products Section -->
+<section class="bg-black py-20">
+
+    <h1 class="text-5xl font-bold text-white text-center">
+        Featured Products
+    </h1>
+
+    <p class="text-gray-400 text-center mt-4 mb-12">
+        Discover our premium office furniture collection.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 w-[95%] mx-auto">
+
+        <!-- Card 1 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-yellow-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Executive Chair</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Comfortable ergonomic chair for long working hours.
+                </p>
+
+                <div class="flex justify-between items-center mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.24,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg transition">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-blue-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Office Desk</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Spacious wooden executive office desk.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.39,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-green-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Meeting Table</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Premium conference table for team meetings.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.55,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-purple-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Reception Desk</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Stylish reception counter for modern offices.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.69,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-red-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Office Sofa</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Elegant sofa for reception and waiting areas.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.44,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-cyan-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Bookshelf</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Spacious wooden shelf for office storage.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.21,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-pink-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1486946255434-2466348c2166?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">File Cabinet</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Secure steel cabinet for office documents.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.18,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-orange-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Workstation</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Modern workstation for productive teams.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.48,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-indigo-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Office Cabinet</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Stylish cabinet with multiple storage shelves.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.34,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-5 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-yellow-500/40 hover:-translate-y-2 duration-300">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500"
+                class="h-56 w-full object-cover">
+
+            <div class="p-5">
+                <h2 class="text-white text-xl font-bold">Office Lounge Chair</h2>
+
+                <p class="text-gray-400 text-sm mt-2">
+                    Luxury lounge chair with premium cushioning.
+                </p>
+
+                <div class="flex justify-between mt-4">
+                    <span class="text-yellow-400 font-bold text-xl">Rs.27,999</span>
+                    <span class="text-yellow-400">★★★★★</span>
+                </div>
+
+                <button class="w-full mt-2 bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 rounded-lg">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- product categories -->
+ 
+ <section class="bg-black px-2 py-2">
+    <h1 class="text-5xl text-white text-center -mt-4">categories</h1>
+    <p class=" text-white text-base font-bold text-center mt-4">find best quality products in our lists,for more details visit the prducts list</p>
+  <div class="bg-black w-full h-[400px] rounded shadow-lg hover:shadow-blue-500">
+    <div class="w-full h-[400px] bg-black flex items-center justify-center gap-8 p-6">
+
+    <!-- Chair Card -->
+    <div class="w-72 h-80 bg-zinc-900 rounded-xl shadow-lg hover:scale-105 transition duration-300 overflow-hidden">
+        <img
+            src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600"
+            alt="Office Chair"
+            class="w-full h-40 object-cover">
+
+        <div class="p-4 text-white">
+            <h2 class="text-xl font-bold">Executive Chair</h2>
+
+            <p class="text-gray-400 text-sm mt-2">
+                Ergonomic office chair with adjustable height and lumbar support.
+            </p>
+
+            <div class="flex justify-between items-center mt-5">
+                <span class="text-yellow-400 font-bold">$199</span>
+
+                <button class="bg-yellow-500 text-black px-4 py-2 rounded-lg hover:bg-yellow-400 transition">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Table Card -->
+    <div class="w-72 h-80 bg-zinc-900 rounded-xl shadow-lg hover:scale-105 transition duration-300 overflow-hidden">
+        <img
+            src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600"
+            alt="Office Table"
+            class="w-full h-40 object-cover">
+
+        <div class="p-4 text-white">
+            <h2 class="text-xl font-bold">Office Desk</h2>
+
+            <p class="text-gray-400 text-sm mt-2">
+                Modern wooden office desk with cable management and storage.
+            </p>
+
+            <div class="flex justify-between items-center mt-5">
+                <span class="text-yellow-400 font-bold">$299</span>
+
+                <button class="bg-yellow-500 text-black px-4 py-2 rounded-lg hover:bg-yellow-400 transition">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Workstation Card -->
+    <div class="w-72 h-80 bg-zinc-900 rounded-xl shadow-lg hover:scale-105 transition duration-300 overflow-hidden">
+        <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600"
+            alt="Office Workstation"
+            class="w-full h-40 object-cover">
+
+        <div class="p-4 text-white">
+            <h2 class="text-xl font-bold">Office Workstation</h2>
+
+            <p class="text-gray-400 text-sm mt-2">
+                Spacious workstation with drawers and premium laminated finish.
+            </p>
+
+            <div class="flex justify-between items-center mt-5">
+                <span class="text-yellow-400 font-bold">$499</span>
+
+                <button class="bg-yellow-500 text-black px-4 py-2 rounded-lg hover:bg-yellow-400 transition">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+</div>
+    
+  </div>
+ </section>
+ <!-- statisticc and achievments -->
+  <section class="w-full bg-black py-16 px-8">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-white">
+            Our Statistics & Achievements
+        </h2>
+
+        <p class="text-gray-400 mt-3">
+            Trusted by businesses across Pakistan with premium office furniture.
+        </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Card 1 -->
+        <div class="bg-zinc-900 border border-yellow-500 rounded-2xl p-8 text-center shadow-lg hover:scale-105 hover:shadow-yellow-500/30 transition duration-300">
+            <div class="text-5xl mb-4">😊</div>
+
+            <h3 class="text-5xl font-bold text-yellow-400">
+                500+
+            </h3>
+
+            <p class="text-gray-300 mt-3 text-lg">
+                Happy Customers
+            </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-zinc-900 border border-yellow-500 rounded-2xl p-8 text-center shadow-lg hover:scale-105 hover:shadow-yellow-500/30 transition duration-300">
+            <div class="text-5xl mb-4">🪑</div>
+
+            <h3 class="text-5xl font-bold text-yellow-400">
+                1200+
+            </h3>
+
+            <p class="text-gray-300 mt-3 text-lg">
+                Products Delivered
+            </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-zinc-900 border border-yellow-500 rounded-2xl p-8 text-center shadow-lg hover:scale-105 hover:shadow-yellow-500/30 transition duration-300">
+            <div class="text-5xl mb-4">🏢</div>
+
+            <h3 class="text-5xl font-bold text-yellow-400">
+                80+
+            </h3>
+
+            <p class="text-gray-300 mt-3 text-lg">
+                Corporate Clients
+            </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-zinc-900 border border-yellow-500 rounded-2xl p-8 text-center shadow-lg hover:scale-105 hover:shadow-yellow-500/30 transition duration-300">
+            <div class="text-5xl mb-4">⭐</div>
+
+            <h3 class="text-5xl font-bold text-yellow-400">
+                98%
+            </h3>
+
+            <p class="text-gray-300 mt-3 text-lg">
+                Customer Satisfaction
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- testimonials -->
+ <section class="w-full bg-black py-16 px-8">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-white">
+            Customer Testimonials
+        </h2>
+
+        <p class="text-gray-400 mt-3">
+            See what our valued customers say about our office furniture and service.
+        </p>
+    </div>
+
+    <!-- Testimonial Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1 -->
+        <div class="bg-zinc-900 border border-yellow-500 rounded-2xl p-8 hover:scale-105 transition duration-300">
+
+            <div class="flex text-yellow-400 text-2xl mb-4">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="text-gray-300 italic leading-7">
+                "The quality of the executive chairs exceeded our expectations.
+                Delivery was quick, and the customer service was outstanding."
+            </p>
+
+            <div class="flex items-center mt-6">
+
+                <img
+                    src="https://randomuser.me/api/portraits/men/32.jpg"
+                    class="w-14 h-14 rounded-full border-2 border-yellow-500 object-cover">
+
+                <div class="ml-4">
+                    <h3 class="text-white font-semibold">
+                        Ahmed Khan
+                    </h3>
+
+                    <p class="text-gray-400 text-sm">
+                        Office Manager
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-zinc-900 border border-yellow-500 rounded-2xl p-8 hover:scale-105 transition duration-300">
+
+            <div class="flex text-yellow-400 text-2xl mb-4">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="text-gray-300 italic leading-7">
+                "Beautiful workstations with premium finishing. Our office looks
+                much more professional now."
+            </p>
+
+            <div class="flex items-center mt-6">
+
+                <img
+                    src="https://randomuser.me/api/portraits/women/44.jpg"
+                    class="w-14 h-14 rounded-full border-2 border-yellow-500 object-cover">
+
+                <div class="ml-4">
+                    <h3 class="text-white font-semibold">
+                        Fatima Ali
+                    </h3>
+
+                    <p class="text-gray-400 text-sm">
+                        Business Owner
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-zinc-900 border border-yellow-500 rounded-2xl p-8 hover:scale-105 transition duration-300">
+
+            <div class="flex text-yellow-400 text-2xl mb-4">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="text-gray-300 italic leading-7">
+                "Affordable prices, premium quality, and excellent customer
+                support. Highly recommended for office furniture."
+            </p>
+
+            <div class="flex items-center mt-6">
+
+                <img
+                    src="https://randomuser.me/api/portraits/men/67.jpg"
+                    class="w-14 h-14 rounded-full border-2 border-yellow-500 object-cover">
+
+                <div class="ml-4">
+                    <h3 class="text-white font-semibold">
+                        Usman Malik
+                    </h3>
+
+                    <p class="text-gray-400 text-sm">
+                        Company Director
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+  <section class="w-full bg-black py-16 px-8">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-white">
+            Contact Us
+        </h2>
+
+        <p class="text-gray-400 mt-3">
+            We'd love to hear from you. Get in touch with us today.
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+        <!-- Contact Form -->
+        <div class="bg-zinc-900 p-8 rounded-2xl border border-yellow-500 shadow-lg">
+
+            <h3 class="text-2xl font-semibold text-yellow-400 mb-6">
+                Send Us a Message
+            </h3>
+
+            <form class="space-y-5">
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    class="w-full p-4 rounded-lg bg-black border border-gray-700 text-white focus:outline-none focus:border-yellow-500">
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    class="w-full p-4 rounded-lg bg-black border border-gray-700 text-white focus:outline-none focus:border-yellow-500">
+
+                <input
+                    type="tel"
+                    placeholder="Phone Number"
+                    class="w-full p-4 rounded-lg bg-black border border-gray-700 text-white focus:outline-none focus:border-yellow-500">
+
+                <textarea
+                    rows="6"
+                    placeholder="Write your message..."
+                    class="w-full p-4 rounded-lg bg-black border border-gray-700 text-white focus:outline-none focus:border-yellow-500"></textarea>
+
+                <button
+                    class="w-full bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-4 rounded-lg transition duration-300">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Contact Info + Map -->
+        <div class="space-y-8">
+
+            <!-- Contact Information -->
+            <div class="bg-zinc-900 p-8 rounded-2xl border border-yellow-500">
+
+                <h3 class="text-2xl font-semibold text-yellow-400 mb-6">
+                    Contact Information
+                </h3>
+
+                <div class="space-y-4 text-gray-300">
+
+                    <p>
+                        📍 rawalpindi, punjab, Pakistan
+                    </p>
+
+                    <p>
+                        📞 +92 316 6687166
+                    </p>
+
+                    <p>
+                        ✉ info@alinsaaffurniture.com
+                    </p>
+
+                    <p>
+                        🕒 Monday - Saturday
+                        <br>
+                        9:00 AM - 7:00 PM
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Google Map -->
+            <div class="rounded-2xl overflow-hidden border border-yellow-500">
+
+                <iframe
+                    src="https://www.google.com/maps?q=Abbottabad,Pakistan&output=embed"
+                    class="w-full h-80"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="bg-zinc-950 border-t border-yellow-500 mt-20">
+
+    <div class="max-w-7xl mx-auto px-8 py-14">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+            <!-- Company -->
+            <div>
+
+                <h2 class="text-3xl font-bold text-yellow-400">
+                    Alinsaaf
+                </h2>
+
+                <p class="text-gray-400 mt-4 leading-7">
+                    We provide premium office furniture including executive
+                    chairs, office desks, workstations, conference tables,
+                    and complete office interior solutions across Pakistan.
+                </p>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+
+                <h3 class="text-xl font-semibold text-white mb-5">
+                    Quick Links
+                </h3>
+
+                <ul class="space-y-3">
+
+                    <li>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400 transition">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400 transition">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400 transition">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400 transition">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400 transition">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Products -->
+            <div>
+
+                <h3 class="text-xl font-semibold text-white mb-5">
+                    Products
+                </h3>
+
+                <ul class="space-y-3">
+
+                    <li class="text-gray-400 hover:text-yellow-400 cursor-pointer transition">
+                        Executive Chairs
+                    </li>
+
+                    <li class="text-gray-400 hover:text-yellow-400 cursor-pointer transition">
+                        Office Tables
+                    </li>
+
+                    <li class="text-gray-400 hover:text-yellow-400 cursor-pointer transition">
+                        Workstations
+                    </li>
+
+                    <li class="text-gray-400 hover:text-yellow-400 cursor-pointer transition">
+                        Conference Tables
+                    </li>
+
+                    <li class="text-gray-400 hover:text-yellow-400 cursor-pointer transition">
+                        Storage Cabinets
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+            <div>
+
+                <h3 class="text-xl font-semibold text-white mb-5">
+                    Contact Us
+                </h3>
+
+                <div class="space-y-4 text-gray-400">
+
+                    <p>📍 rawalpind, Pakistan</p>
+
+                    <p>📞 +92 316 6687166</p>
+
+                    <p>✉ info@alinsaaffurniture.com</p>
+
+                    <p>🕒 Mon - Sat (9 AM - 7 PM)</p>
+
+                </div>
+
+                <!-- Social Icons -->
+
+                <div class="flex gap-4 mt-6">
+
+                    <a href="#" class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-yellow-400 hover:bg-yellow-500 hover:text-black transition">
+                        F
+                    </a>
+
+                    <a href="#" class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-yellow-400 hover:bg-yellow-500 hover:text-black transition">
+                        I
+                    </a>
+
+                    <a href="#" class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-yellow-400 hover:bg-yellow-500 hover:text-black transition">
+                        X
+                    </a>
+
+                    <a href="#" class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-yellow-400 hover:bg-yellow-500 hover:text-black transition">
+                        L
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+
+        <div class="border-t border-zinc-800 mt-12 pt-6 flex flex-col md:flex-row justify-between items-center">
+
+            <p class="text-gray-500 text-center">
+                © 2026 Alinsaaf Office Furniture. All Rights Reserved.
+            </p>
+
+            <div class="flex gap-6 mt-4 md:mt-0">
+
+                <a href="#" class="text-gray-500 hover:text-yellow-400 transition">
+                    Privacy Policy
+                </a>
+
+                <a href="#" class="text-gray-500 hover:text-yellow-400 transition">
+                    Terms & Conditions
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+</body>
+</html>
